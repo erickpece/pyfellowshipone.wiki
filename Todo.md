@@ -1,0 +1,5 @@
+- [ ] Include all API methods
+- [ ] Implement proper logging
+- [ ] Dependencies & setup
+- [ ] Check licensing
+- [ ] Credit implemented packages
